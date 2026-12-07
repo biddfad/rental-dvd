@@ -13,6 +13,8 @@ rental_dvd/
 ├── setup_db.php                    # Skrip inisialisasi ulang basis data dan akun demo
 ├── Laporan_UAS_Pemweb2_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.docx
 ├── UAS_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.zip
+├── siap_upload_infinityfree/       # Folder bersih khusus unggah langsung ke htdocs InfinityFree
+├── siap_upload_infinityfree.zip    # Arsip paket htdocs (1,39 MB) untuk Extract di File Manager
 │
 ├── api/
 │   └── cek_voucher.php             # Endpoint JSON AJAX validasi kode voucher & referral

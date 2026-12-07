@@ -151,3 +151,14 @@ Dokumen ini memuat catatan audit implementasi setiap langkah teknis pengembangan
   4. Mengemas ulang `UAS_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.zip` dengan `database.sql` terbaru.
   5. Mencatat insiden pada `docs/BUG_LOG.MD`, `docs/CHANGELOG.MD` (v1.4.1), `docs/STRUKTUR_FILE.MD`, dan melakukan commit/push ke GitHub.
 - **Status Akhir:** `database.sql` bersih dan siap diimpor langsung ke phpMyAdmin InfinityFree.
+
+---
+
+## Sesi 14: Pembuatan Paket Khusus Unggah `htdocs` InfinityFree (2026-12-07 20:14 WIB)
+- **Instruksi Pengguna:** Membuat folder khusus siap unggah langsung ke direktori `htdocs` pada File Manager InfinityFree.
+- **Tindakan Teknis:**
+  1. Menyalin 42 berkas runtime produksi (`index.php`, `login.php`, `logout.php`, `admin/`, `api/`, `assets/`, `config/`, `includes/`, `kasir/`, `member/`) ke folder `siap_upload_infinityfree/` (bebas berkas `tests/`, `docs/`, `tools/`, dan `setup_db.php`).
+  2. Menyesuaikan `siap_upload_infinityfree/config/database.php` untuk host `sql309.infinityfree.com`, user `if0_43636279`, dan database `if0_43636279_rental_dvd` (tinggal mengisi `$dbPass`).
+  3. Mengemas `siap_upload_infinityfree.zip` untuk fitur *Upload & Extract* di File Manager InfinityFree.
+  4. Memvalidasi `php -l` pada seluruh berkas di `siap_upload_infinityfree/` serta memperbarui `.gitignore` dan dokumentasi `docs/`.
+- **Status Akhir:** Folder `siap_upload_infinityfree/` dan arsip `siap_upload_infinityfree.zip` siap diunggah ke `htdocs`.

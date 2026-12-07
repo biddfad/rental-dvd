@@ -139,3 +139,15 @@ Dokumen ini memuat catatan audit implementasi setiap langkah teknis pengembangan
   3. Memperbarui `README.md` dan `docs/STRUKTUR_FILE.MD`.
   4. Melakukan `git add`, `git commit`, dan `git push -u origin main`.
 - **Status Akhir:** Repositori GitHub `biddfad/rental-dvd` diperbarui pada branch `main`.
+
+---
+
+## Sesi 13: Perbaikan Encoding `database.sql` untuk Impor phpMyAdmin InfinityFree (2026-12-07 20:08 WIB)
+- **Instruksi Pengguna:** Menganalisis dan memperbaiki error `701 errors: Unexpected character near "" at position 1, 3, 5...` saat mengimpor `database.sql` ke phpMyAdmin InfinityFree (`if0_43636279_rental_dvd`).
+- **Tindakan Teknis:**
+  1. Mendeteksi BOM UTF-16 LE (`b'\xff\xfe'`) pada `database.sql` akibat pengalihan output PowerShell `>`.
+  2. Mengonversi `database.sql` menjadi UTF-8 murni tanpa BOM (42.962 byte, `0` null byte).
+  3. Menguji impor penuh ke database sementara `rental_dvd_verify` (7 tabel, 137 DVD, 5 voucher berhasil) lalu membersihkan database sementara dan menjalankan `tests/test_suite.py` (59/59 lulus).
+  4. Mengemas ulang `UAS_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.zip` dengan `database.sql` terbaru.
+  5. Mencatat insiden pada `docs/BUG_LOG.MD`, `docs/CHANGELOG.MD` (v1.4.1), `docs/STRUKTUR_FILE.MD`, dan melakukan commit/push ke GitHub.
+- **Status Akhir:** `database.sql` bersih dan siap diimpor langsung ke phpMyAdmin InfinityFree.

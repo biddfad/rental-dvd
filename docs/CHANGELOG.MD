@@ -4,6 +4,16 @@ Seluruh catatan pembaruan versi, penambahan fitur, dan audit perbaikan dicatat p
 
 ---
 
+## [1.4.1] - 2026-12-07
+
+### Diperbaiki (SQL Encoding Fix for Hosting Import)
+- **Konversi Encoding `database.sql` ke UTF-8 Tanpa BOM:**
+  - Memperbaiki defek UTF-16 LE bawaan pengalihan PowerShell (`0xFF 0xFE` dan null byte di setiap posisi ganjil) yang menyebabkan error `701 errors... Unexpected character near ""` saat diimpor di phpMyAdmin InfinityFree.
+  - Memverifikasi ulang impor bersih seluruh 7 tabel ke MySQL serta memperbarui arsip [UAS_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.zip](file:///E:/SEM7/PEMROWEB2/rental_dvd/UAS_07TPLP003_231011400168_ABID-FADLI-JUNAEDI.zip).
+  - Menambahkan catatan defek pada `docs/BUG_LOG.MD`.
+
+---
+
 ## [1.4.0] - 2026-12-07
 
 ### Ditambahkan (Laporan Akhir UAS Pemrograman Web 2 & Paket Pengumpulan ZIP)

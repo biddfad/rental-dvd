@@ -78,6 +78,7 @@ rental_dvd/
     ├── INTEGRATION_GUIDE.MD        # Panduan integrasi modul
     ├── MAINTENANCE_GUIDE.MD        # SOP pemeliharaan dan cara run manual
     ├── TROUBLESHOOTING.MD          # Runbook penanganan kendala
+    ├── BUG_LOG.MD                  # Catatan defek fungsional & resolusinya
     ├── CHANGELOG.MD                # Riwayat perubahan dan versi pengembangan
     └── EXECUTION_LOG.MD            # Jejak audit langkah implementasi sistem
 ```

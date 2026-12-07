@@ -1,0 +1,58 @@
+# SENSITIVE DATA AND ENVIRONMENT PROTECTION
+.env
+.env.*
+*.env
+env.local
+*.env.local
+token.json
+tokens.json
+credentials.json
+client_secret*.json
+cookies.json
+*.pem
+*.key
+
+# AUTH, LOGS AND SESSIONS
+auth/
+baileys_auth_info/
+auth_info/
+auth_info_baileys/
+*session*
+*.session
+logs/
+*.log
+*.log.*
+sessions/
+execution_traces.jsonl
+*.jsonl
+
+# DEPENDENCIES, RUNTIME AND PYTHON CACHE
+node_modules/
+vendor/
+tools/
+*.exe
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS, IDE AND SCRATCH ARTIFACTS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+Desktop.ini
+ehthumbs.db
+.gemini/
+scratch/
+test_*.mjs
+test_*.ps1
+
+# UNRELATED COURSE REPORTS & DISTRIBUTION ARCHIVES
+TT2_*
+Soal Tugas Terstruktur PRA UAS.pdf
+UAS_*.zip
